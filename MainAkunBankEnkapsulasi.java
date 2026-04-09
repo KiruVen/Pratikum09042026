@@ -27,8 +27,7 @@ public class MainAkunBankEnkapsulasi {
 
     
     public static void main(String[] args) {
-        
-        System.out.println("Objek 1 menggunakan constructor 1");
+
         Scanner input = new Scanner(System.in);
 
         System.out.print("No Rekening : ");
